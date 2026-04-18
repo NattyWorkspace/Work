@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kenneth Bahl · CHG-MERIDIAN</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f5f5f3;
+      min-height: 100vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 420px;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 2rem 1.5rem 2.5rem;
+      border: 1px solid #e8e8e6;
+    }
+
+    .logo-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid #ebebea;
+      margin-bottom: 1.5rem;
+    }
+
+    .logo-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: #1a1a1a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-mark span {
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .logo-name {
+      font-size: 13px;
+      font-weight: 500;
+      color: #888;
+      letter-spacing: 0.05em;
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 1.25rem;
+    }
+
+    /* Replace the .avatar div with an <img> tag and your photo URL to show your photo */
+    .avatar {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: #f0f0ee;
+      border: 1px solid #e8e8e6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 500;
+      color: #888;
+      flex-shrink: 0;
+    }
+
+    .profile-text .name {
+      font-size: 17px;
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+
+    .profile-text .role {
+      font-size: 13px;
+      color: #888;
+      margin-top: 3px;
+    }
+
+    .pitch {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.75;
+      margin-bottom: 1.25rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 1.5rem;
+    }
+
+    .tag {
+      font-size: 11px;
+      color: #777;
+      border: 1px solid #e8e8e6;
+      border-radius: 99px;
+      padding: 3px 10px;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #ebebea;
+      margin-bottom: 1.5rem;
+    }
+
+    .nl-card {
+      border: 1px solid #e8e8e6;
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .nl-heading {
+      font-size: 15px;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin-bottom: 6px;
+    }
+
+    .nl-sub {
+      font-size: 13px;
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 4px;
+    }
+
+    .nl-detail {
+      font-size: 12px;
+      color: #999;
+      line-height: 1.6;
+      margin-bottom: 1.25rem;
+    }
+
+    .nl-btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background: #1a1a1a;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+
+    .nl-btn:hover { opacity: 0.85; }
+
+    .nl-note {
+      font-size: 11px;
+      color: #aaa;
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .links {
+      display: flex;
+      gap: 8px;
+    }
+
+    .link-btn {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 10px 0;
+      border: 1px solid #e8e8e6;
+      border-radius: 8px;
+      font-size: 12px;
+      color: #666;
+      text-decoration: none;
+      background: #ffffff;
+      transition: background 0.15s;
+    }
+
+    .link-btn:hover {
+      background: #f5f5f3;
+      color: #1a1a1a;
+    }
+
+    .footer {
+      margin-top: 2rem;
+      text-align: center;
+      font-size: 11px;
+      color: #bbb;
+      letter-spacing: 0.03em;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <div class="logo-bar">
+      <div class="logo-mark"><span>CHG</span></div>
+      <span class="logo-name">CHG-MERIDIAN</span>
+    </div>
+
+    <div class="profile">
+      <div class="avatar">KB</div>
+      <!-- To use your photo, replace the div above with:
+           <img src="YOUR_PHOTO_URL" class="avatar" style="object-fit:cover;" alt="Kenneth Bahl"> -->
+      <div class="profile-text">
+        <div class="name">Kenneth Bahl</div>
+        <div class="role">Remarketing Manager · Norway</div>
+      </div>
+    </div>
+
+    <p class="pitch">
+      I sell ex-lease enterprise IT — servers, storage, networking, and laptops —
+      directly from CHG-MERIDIAN's own portfolio to VARs and wholesalers across
+      Europe and the Nordics.
+    </p>
+
+    <div class="tags">
+      <span class="tag">Dell</span>
+      <span class="tag">HPE</span>
+      <span class="tag">Cisco</span>
+      <span class="tag">Servers</span>
+      <span class="tag">Storage</span>
+      <span class="tag">Networking</span>
+      <span class="tag">Laptops</span>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="nl-card">
+      <div class="nl-heading">Get daily stock offers</div>
+      <div class="nl-sub">We release new ex-lease lots every day — straight from our own portfolio.</div>
+      <div class="nl-detail">Sign up and choose which categories interest you. You'll only hear from us when we have relevant stock.</div>
+      <a class="nl-btn"
+         href="https://65b27dd9.sibforms.com/serve/MUIFAJd0WA8fu_cjZDt63m-wcmieU9i46jdr92md7w8splIzoA7UBIyFqKAD2rrd9kzoeLsXplbYoh8eKRN8niXVtQwomZRmX_Do7ar-WYSzqkljhLxadICsBbtuh-7CdtdpsqMtLZN_y1D-uLL5v5jZUTNsHJR45fuWJ0smcp1vnZjwE5PWMP0Lx4A706Y9hX7_Sy4_kKBsChpo"
+         target="_blank">
+        Choose your categories &amp; sign up
+      </a>
+      <div class="nl-note">Takes 30 seconds · Unsubscribe anytime</div>
+    </div>
+
+    <div class="links">
+      <a href="mailto:kenneth.bahl@chg-meridian.com" class="link-btn">✉ Email</a>
+      <a href="https://linkedin.com/in/kennethheggenbahl" class="link-btn">in LinkedIn</a>
+      <a href="https://chg-meridian.com" class="link-btn">&#8853; Website</a>
+    </div>
+
+    <div class="footer">CHG-MERIDIAN · Skien, Norway</div>
+
+  </div>
+</body>
+</html>
